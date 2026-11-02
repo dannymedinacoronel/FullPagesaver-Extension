@@ -184,6 +184,11 @@ Descarga el ZIP del [último Release](https://github.com/dannymedinacoronel/Full
 
 Guarda solo contenido sobre el que tengas derechos o permiso de su titular. El usuario es el único responsable del uso que haga de la extensión y de las copias que genere.
 
+## Comunidad
+
+- 💬 ¿Dudas, ideas o trucos? Cuéntalo en [Discussions](https://github.com/dannymedinacoronel/FullPagesaver-Extension/discussions).
+- ⭐ Si la extensión te ayuda, una estrella en este repositorio me ayuda a que más gente la encuentre.
+
 ## Autor
 
 Danny Medina Coronel · empresademkor@gmail.com
